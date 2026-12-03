@@ -1,6 +1,6 @@
 <div align="center">
 
-# Vaibhav S Gowda Times
+# Vaibhav S Gowda 
 
 <sub><b>BACKEND OR FULL-STACK ENGINEER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
 
