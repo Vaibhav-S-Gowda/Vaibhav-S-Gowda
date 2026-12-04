@@ -2,14 +2,14 @@
 
 # Vaibhav S Gowda 
 
-<sub><b>BACKEND OR FULL-STACK ENGINEER</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
+<p align="center">
+  <code>Backend Engineer</code> • <code>Full-Stack Developer</code> • <code>Computer Vision Enthusiast</code> • <code>Data Foundations</code>
+</p> 
 
 </div>
 
 
-<!-- <p align="center">
-  <code>Backend Engineer</code> • <code>Full-Stack Developer</code> • <code>Computer Vision Enthusiast</code> • <code>Data Foundations</code>
-</p> -->
+
 
 # Professional Overview
 I am **Vaibhav S Gowda**, an **Aspiring Software Development Engineer (SDE)** specializing in systems architecture, cloud-native scalability, and high-performance applications. I enjoy solving complex problems ranging from low-level system design to computer vision and financial modeling.
@@ -113,7 +113,6 @@ Ultra-low latency visual collaboration platform designed for concurrent sketchin
 -->
 
 <p align="center">
-  <img src="output/bonsai-growth.gif" alt="Bonsai growth" width="48%" height="40%" align="middle" />
   <img src="metrics.isocalendar.svg" alt="Isometric Contribution Calendar" width="48%" align="middle" />
 </p>
 
