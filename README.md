@@ -9,108 +9,10 @@
 </div>
 
 
-
-
 # Professional Overview
 I am **Vaibhav S Gowda**, an **Aspiring Software Development Engineer (SDE)** specializing in systems architecture, cloud-native scalability, and high-performance applications. I enjoy solving complex problems ranging from low-level system design to computer vision and financial modeling.
 
 <br/>
-
-<!--
-# Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### **Aetheris Risk**
-*Enterprise Financial Risk Platform*
-
-AI-powered financial risk analysis platform combining borrower parameters with ESG sustainability metrics for dynamic scoring.
-
-**Highlights**
-- ESG-integrated credit scoring engine
-- Persistent Python inference worker (~30–150 ms latency)
-- Live model hyperparameter retraining
-
-<br/>
-
-`React` `Express` `Node.js` `Python` `Scikit-Learn`
-
-<br/>
-
-<a href="https://github.com/Vaibhav-S-Gowda/Aetheris-Risk">
-  <img src="https://img.shields.io/badge/View_Repository-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### **Eye Strain Monitor**
-*Computer Vision Wellness Assistant*
-
-Real-time fatigue detection engine utilizing MediaPipe Face Mesh to monitor strain telemetry and user posture.
-
-**Highlights**
-- Real-time blink & head posture tracking
-- Facial distance telemetry calculation
-- Smart alert system with session analytics
-
-<br/>
-
-`Python` `OpenCV` `MediaPipe` `Flask`
-
-<br/>
-
-<a href="https://github.com/Vaibhav-S-Gowda/Eye-Strain-Monitor">
-  <img src="https://img.shields.io/badge/View_Repository-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### **Scribophobia**
-*Collaborative Whiteboard*
-
-Ultra-low latency visual collaboration platform designed for concurrent sketching and architecture diagramming.
-
-**Highlights**
-- High-performance infinite canvas
-- Real-time WebSocket event architecture
-- Redis-backed state coordination
-
-<br/>
-
-`TypeScript` `React` `Canvas API` `Redis` `Socket.io` `Node.js`
-
-<br/>
-
-<a href="https://github.com/Vaibhav-S-Gowda/Scribophobia">
-  <img src="https://img.shields.io/badge/View_Repository-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-# Currently Exploring
-
-- Distributed Systems
-- Cloud Native Architecture
-- Kubernetes
-- High Performance Backend APIs
-- System Design
-- Event Driven Systems
-- AI Applications
-- Scalable Infrastructure
-
-</td>
-</tr>
-</table>
-
-<br/>
--->
 
 <p align="center">
   <img src="metrics.isocalendar.svg" alt="Isometric Contribution Calendar" width="48%" align="middle" />
