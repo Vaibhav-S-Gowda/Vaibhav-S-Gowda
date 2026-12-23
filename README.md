@@ -10,7 +10,11 @@
 
 
 # Professional Overview
-I am **Vaibhav S Gowda**, an **Aspiring Software Development Engineer (SDE)** specializing in systems architecture, cloud-native scalability, and high-performance applications. I enjoy solving complex problems ranging from low-level system design to computer vision and financial modeling.
+> I'm Vaibhav S Gowda, an aspiring Software Development Engineer who enjoys turning complex problems into working, reliable software. My interests span systems architecture, cloud-native scalability and high-performance applications, and I'm equally at home exploring low-level system design, computer vision or financial modeling.
+
+> I work with Python, Java, C and React, along with big data and machine learning tools. I like to understand how things work beneath the surface and then build them well, with attention to performance, scalability and real-world usefulness.
+
+> I'm always keen to take on challenging problems, learn from experienced people and build things that matter.
 
 <br/>
 
