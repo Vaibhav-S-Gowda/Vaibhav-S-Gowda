@@ -15,7 +15,8 @@ I am **Vaibhav S Gowda**, an **Aspiring Software Development Engineer (SDE)** sp
 <br/>
 
 <p align="center">
-  <img src="metrics.isocalendar.svg" alt="Isometric Contribution Calendar" width="48%" align="middle" />
+  <img src="metrics.isocalendar.svg" alt="Isometric Contribution Calendar" width="54%" align="middle" /><br>
+  <img src="./metrics.languages.svg" alt="Most used languages" width="40%" />
 </p>
 
 ---
