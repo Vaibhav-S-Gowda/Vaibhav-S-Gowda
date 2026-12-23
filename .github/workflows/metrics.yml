@@ -3,7 +3,7 @@ name: Metrics
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"   # daily
+    - cron: "0 0 * * *"
 
 jobs:
   isocalendar:
@@ -11,10 +11,16 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Check token
+        env:
+          TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: 'curl -fsS -o /dev/null -H "Authorization: Bearer $TOKEN" https://api.github.com/user'
+
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics.isocalendar.svg
-          base: ""                          # only render the isocalendar, nothing else
+          base: ""
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year   # or full-year
+          plugin_isocalendar_duration: half-year
+          retries: 1
