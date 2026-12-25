@@ -22,6 +22,7 @@ jobs:
           filename: metrics.languages.svg
           base: ""
           plugin_languages: yes
+          plugin_languages_ignored: "jupyter notebook"
           plugin_languages_limit: 8
           plugin_languages_colors: "0:#ff0000, 1:#ffa500, 2:#ffff00, 3:#008000, 4:#0000ff, 5:#4b0082, 6:#ee82ee, 7:#17252a"
           retries: 1
