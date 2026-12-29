@@ -6,7 +6,7 @@ on:
     - cron: "0 0 * * *"
 
 jobs:
-  isocalendar:
+  metrics:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -16,13 +16,24 @@ jobs:
           TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: 'curl -fsS -o /dev/null -H "Authorization: Bearer $TOKEN" https://api.github.com/user'
 
-      - uses: lowlighter/metrics@latest
+      - name: Isometric calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.isocalendar.svg
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          retries: 1
+
+      - name: Languages
+        uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics.languages.svg
           base: ""
           plugin_languages: yes
-          plugin_languages_ignored: "jupyter notebook"
+          plugin_languages_ignored: "html, css, jupyter notebook"
           plugin_languages_limit: 8
           plugin_languages_colors: "0:#ff0000, 1:#ffa500, 2:#ffff00, 3:#008000, 4:#0000ff, 5:#4b0082, 6:#ee82ee, 7:#17252a"
           retries: 1
