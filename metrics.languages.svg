@@ -11,7 +11,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    11 Languages
+                    12 Languages
                 </h2>
             </section>
             <section class="column">
@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="135.83977854914855" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="135.83977854914855" y="0" width="118.41898422081876" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="254.25876276996732" y="0" width="97.39437896971123" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="351.6531417396785" y="0" width="90.52873815035026" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="442.18187989002877" y="0" width="16.86280354766706" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="459.0446834376959" y="0" width="0.6236610501855898" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="459.6683444878815" y="0" width="0.31513468959708946" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="459.98347917747856" y="0" width="0.01652082252147258" height="8" fill="#17252a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="135.78905940069757" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="135.78905940069757" y="0" width="118.37476955774834" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="254.16382895844592" y="0" width="97.35801436415889" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="351.5218433226048" y="0" width="90.49493700197996" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="442.0167803245848" y="0" width="16.856507401975655" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="458.8732877265604" y="0" width="0.6234281908734995" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="459.4967159174339" y="0" width="0.31501702624932465" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="459.81173294368324" y="0" width="0.1882670563167654" height="8" fill="#17252a"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -77,7 +77,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#17252a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Procfile
+                        Go
                     </div>
                 </div>
             </section>
